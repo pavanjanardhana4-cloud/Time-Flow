@@ -1,0 +1,7 @@
+{
+  "name": "Chronos Atelier",
+  "description": "A premium AI-powered time-travel photo booth. Transform your portrait into historical masterpieces and analyze artifacts with deep-reasoning AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
